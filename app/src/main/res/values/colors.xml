@@ -14,4 +14,11 @@
     <!-- Text Colors -->
     <color name="textPrimary">#212121</color>
     <color name="textSecondary">#757575</color>
+
+    <!-- iOS-style colors for modern UI -->
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_background">#F2F2F7</color>
+    <color name="ios_secondary_background">#FFFFFF</color>
+    <color name="ios_text">#000000</color>
+    <color name="ios_secondary_text">#8E8E93</color>
 </resources>

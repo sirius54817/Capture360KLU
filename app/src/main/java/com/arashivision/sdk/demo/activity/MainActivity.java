@@ -75,7 +75,7 @@ public class MainActivity extends BaseObserveCameraActivity {
             makePostRequest();
         });
 
-        findViewById(R.id.btn_connect_by_ble).setOnClickListener(v -> {
+        findViewById(R.id.connect_ble_button).setOnClickListener(v -> {
             startActivity(new Intent(MainActivity.this, BleActivity.class));
         });
 

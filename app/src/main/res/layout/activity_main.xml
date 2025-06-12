@@ -1,103 +1,149 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#EEEEEE">
+    android:background="#F5F5F5"
+    android:padding="16dp">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <LinearLayout
+        <!-- Full Demo Section -->
+        <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@android:color/white"
-            android:gravity="center_vertical"
-            android:minHeight="64dp"
-            android:paddingStart="4dp"
-            android:paddingTop="8dp"
-            android:paddingEnd="8dp"
-            android:paddingBottom="8dp">
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
 
-            <Button
-                android:id="@+id/btn_full_demo"
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="@string/main_full_demo_button"
-                android:textAllCaps="false" />
+                android:background="@drawable/card_background"
+                android:gravity="center_vertical"
+                android:minHeight="64dp"
+                android:padding="16dp"
+                style="?android:attr/buttonBarStyle">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:text="@string/main_full_demo_desc" />
-        </LinearLayout>
+                <Button
+                    android:id="@+id/btn_full_demo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/main_full_demo_button"
+                    android:textAllCaps="false"
+                    android:background="@drawable/rounded_button"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:elevation="2dp"
+                    style="?android:attr/buttonBarButtonStyle"/>
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:text="@string/main_full_demo_desc"
+                    android:textColor="#333333"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Connection Options Section -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:layout_marginTop="20dp"
-            android:layout_marginEnd="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
             android:text="@string/main_item_desc_connect"
-            android:textColor="#444444"
-            android:textStyle="bold" />
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
 
-        <LinearLayout
+        <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
-            android:layout_height="64dp"
-            android:layout_marginTop="4dp"
-            android:background="@android:color/white"
-            android:gravity="center_vertical"
-            android:paddingStart="4dp"
-            android:paddingEnd="8dp"
-            android:weightSum="3">
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
 
-            <Button
-                android:id="@+id/btn_connect_by_wifi"
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/main_connect_wifi_button"
-                android:textAllCaps="false" />
+                android:orientation="horizontal"
+                android:padding="12dp"
+                style="?android:attr/buttonBarStyle">
 
-            <Button
-                android:id="@+id/btn_connect_by_usb"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/main_connect_usb_button"
-                android:textAllCaps="false" />
+                <Button
+                    android:id="@+id/btn_connect_by_wifi"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="@string/connect_camera_wifi"
+                    android:textAllCaps="false"
+                    android:background="@drawable/rounded_button"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:elevation="2dp"
+                    style="?android:attr/buttonBarButtonStyle"/>
 
-            <Button
-                android:id="@+id/btn_connect_by_ble"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/main_connect_ble_button"
-                android:textAllCaps="false" />
+                <Button
+                    android:id="@+id/btn_connect_by_usb"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="@string/connect_camera_usb"
+                    android:textAllCaps="false"
+                    android:background="@drawable/rounded_button"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:elevation="2dp"
+                    style="?android:attr/buttonBarButtonStyle"/>
 
-            <Button
-                android:id="@+id/btn_close_camera"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/main_disconnect_button"
-                android:textAllCaps="false" />
-        </LinearLayout>
+                <Button
+                    android:id="@+id/btn_close_camera"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/main_disconnect_button"
+                    android:textAllCaps="false"
+                    android:background="@drawable/rounded_button"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:elevation="2dp"
+                    style="?android:attr/buttonBarButtonStyle"/>
 
+                <Button
+                    android:id="@+id/connect_ble_button"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Connect BLE"
+                    android:textAllCaps="false"
+                    android:background="@drawable/rounded_button"
+                    android:textColor="@android:color/white"
+                    android:padding="12dp"
+                    android:elevation="2dp"
+                    style="?android:attr/buttonBarButtonStyle"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Show Projects Button -->
         <Button
             android:id="@+id/show_Projects"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Show Projects"
-            android:layout_marginTop="30dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/show_projects"
             android:textAllCaps="false"
-            android:layout_marginLeft="120dp"
-            android:layout_centerHorizontal="true"/>
-
+            android:background="@drawable/rounded_button"
+            android:textColor="@android:color/white"
+            android:padding="16dp"
+            android:elevation="2dp"
+            style="?android:attr/buttonBarButtonStyle"/>
 
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>
