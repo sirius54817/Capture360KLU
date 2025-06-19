@@ -161,15 +161,15 @@
 
         <Button
             android:id="@+id/uploadSaveButton"
+            style="?android:attr/buttonBarButtonStyle"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="@string/upload_and_save"
-            android:textColor="@android:color/white"
-            android:padding="12dp"
             android:background="@drawable/rounded_button"
             android:elevation="2dp"
-            style="?android:attr/buttonBarButtonStyle"/>
+            android:padding="12dp"
+            android:text="@string/upload_and_save"
+            android:textColor="@android:color/white" />
     </LinearLayout>
 
     <!-- Progress Bar -->
